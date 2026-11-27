@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kannan | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="glass">
+    <a class="logo" href="#home">&lt;Kannan /&gt;</a>
+    <nav>
+        <a href="#home">Home</a><a href="#about">About</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#downloads">Downloads</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" aria-label="Switch colour theme">☀</button>
+</header>
+<main>
+    <section id="home" class="hero">
+        <div>
+            <span class="tag">Building • Learning • Innovating</span>
+            <p>HELLO WORLD, I'M</p>
+            <h1>Kannan<span>.</span></h1>
+            <h2>Developer &amp; Tech Enthusiast</h2>
+            <p>Class 12 student exploring software development, Windows optimisation, system customisation and web development.</p>
+            <a class="button" href="#projects">Explore Projects ↗</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+        <div class="glass code-art" aria-hidden="true">&lt;/&gt;<small>print("Hello!")</small></div>
+    </section>
+    <section id="about">
+        <h2>About <span>Me</span></h2>
+        <div class="glass panel"><p>I am Kannan, a Class 12 student passionate about programming, Windows performance and system customisation. I am learning Python, OOP and web development while working on optimisation packs and NexusOS.</p></div>
+    </section>
+    <section id="skills">
+        <h2>My <span>Skills</span></h2>
+        <div class="grid skills">
+            <article class="glass panel"><h3>HTML</h3><p>Creating structured and user-friendly web pages.</p><span class="tag">Learning</span></article>
+            <article class="glass panel"><h3>CSS</h3><p>Designing modern, responsive and attractive websites.</p><span class="tag">Learning</span></article>
+            <article class="glass panel"><h3>JavaScript</h3><p>Adding interactivity and dynamic features to websites.</p><span class="tag">Beginner</span></article>
+            <article class="glass panel"><h3>Python</h3><p>Programming, object-oriented development and backend fundamentals.</p><span class="tag">Learning</span></article>
+        <article class="glass panel"><h3>Windows</h3><p>System optimisation, customisation and performance enhancement.</p><span class="tag">Exploring</span></article>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>Featured <span>Projects</span></h2>
+        <div class="filters"><button data-filter="all" aria-pressed="true">All</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="windows" aria-pressed="false">Windows</button><button data-filter="design" aria-pressed="false">Design</button></div>
+        <div class="grid project-grid">
+            <article class="glass panel project" data-category="web"><div class="art">&lt;/&gt;</div><h3>Portfolio Website</h3><p>My personal developer website, hosted on GitHub Pages.</p></article>
+            <article class="glass panel project" data-category="windows"><div class="art">NEXUS</div><h3>NexusOS</h3><p>Windows 10 optimisation project.</p><span class="tag">In development</span><p><a class="button secondary" href="#nexus">View details</a></p></article>
+            <article class="glass panel project" data-category="windows"><div class="art">OPT</div><h3>Windows Optimiser</h3><p>My upcoming application for Windows optimisation and customisation. Name and features to be announced.</p><span class="tag">In development</span></article>
+            <article class="glass panel project" data-category="design">
+                <div class="art">DESIGN</div>
+                <h3>Technuva 2027 – Tech Events Designs</h3>
+                <p>Six social media posters for 2027 technology events, created for my OJT assignment using free Canva templates and original designs.</p>
+                <div class="tags"><span class="tag">Canva</span><span class="tag">Graphic Design</span><span class="tag">Research</span></div>
+                <p><a class="button secondary" href="posters.html">View All 6 Posters</a></p>
+            </article>
+        </div>
+    </section>
+    <section id="nexus">
+        <h2>Nexus<span>OS</span></h2>
+        <div class="glass panel"><span class="tag">In development • Windows 10 22H2 • 64-bit</span>
+        <p>A project exploring a clean Windows desktop and reduced unnecessary background activity. These are development goals, not verified performance results.</p>
+        <div class="grid nexus-grid">
+        <article><h3>Background &amp; startup</h3><p>Minimise unnecessary background applications and optimise startup and power settings.</p></article>
+        <article><h3>RAM &amp; CPU</h3><p>Reduce unnecessary memory usage and background processes.</p></article>
+        <article><h3>Gaming</h3><p>Explore graphics, power and latency settings where compatible.</p></article>
+        <article><h3>Appearance</h3><p>Normal Windows 10 desktop, clean and minimal.</p></article>
+        <article><h3>Compatibility</h3><p>Aim to support different hardware configurations; testing is pending.</p></article>
+        <article><h3>Security</h3><p>Retain Windows Defender and essential security components.</p></article>
+        </div><p>Windows 10 22H2 standard support ended in October 2025. Security updates require applicable extended support. Use a legitimate Windows installation. No modified Windows image is provided.</p></div>
+    </section>
+    <section id="downloads"><h2>Optimisation <span>Packs</span></h2><div class="grid">
+<article class="glass panel project-download"><div class="art">01</div><h3>WIN 10 OPT1</h3><p>Windows optimisation pack. Version, compatibility and instructions to be added.</p><!-- Replace disabled button with a release link when ready. --><button disabled>Download pending</button></article><article class="glass panel project-download"><div class="art">02</div><h3>WIN OPT PACK 2</h3><p>Windows optimisation pack. Version, compatibility and instructions to be added.</p><!-- Replace disabled button with a release link when ready. --><button disabled>Download pending</button></article></div><p>Before applying system tweaks, review the changes, back up important files and prepare a recovery option.</p></section>
+    <section id="contact">
+        <h2>Let's <span>Connect</span></h2>
+        <div class="glass panel"><p>Connect with me through my social profiles or email.</p><div class="socials">
+            <a class="button" href="mailto:glaile710@gmail.com">Email Me</a>
+            <a class="button secondary" href="https://www.instagram.com/_cid_kagenou_23/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="button secondary" href="https://github.com/glaile710-cyber" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div></div>
+    </section>
+</main>
+<footer>Kannan • Built with HTML, CSS and JavaScript, with AI assistance.</footer>
+</body>
+</html>
